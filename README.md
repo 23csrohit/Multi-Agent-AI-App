@@ -33,8 +33,7 @@ The **Multi-Agents AI System from Scratch** is a Python-based application levera
 - **User-Friendly Interface:** Streamlit-based web app for easy interaction and task management.
 
 ## Architecture
-
-```
+----------------------
 +-------------------+
 |       User        |
 +---------+---------+
@@ -72,7 +71,8 @@ The **Multi-Agents AI System from Scratch** is a Python-based application levera
                 +-----+-------+        +-----+-------+
                 |   Logger    |        |   Logger    |
                 +-------------+        +-------------+
-```
+
+ ---------------------
 
 ### Components Breakdown
 
